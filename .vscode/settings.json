@@ -1,0 +1,12 @@
+{
+  "cSpell.ignorePaths": [
+    "**/.gitignore",
+    "**/.env",
+    "**/.venv/**"
+  ],
+  "cSpell.words": [
+    "neondb",
+    "sessionmaker",
+    "sslmode"
+  ]
+}
