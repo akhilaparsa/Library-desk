@@ -52,3 +52,13 @@ class LoanOut(BaseModel):
     returned_on: Optional[date] = None
     fine: int
     book: BookOut
+    
+class LoanOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+    id: int
+    user_id: int
+    borrowed_on: date
+    due_on: date
+    returned_on: Optional[date] = None
+    fine: int
+    book: BookOut
