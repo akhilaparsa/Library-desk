@@ -1,0 +1,59 @@
+:root {
+--ink: #1d2433;
+--paper: #f7f4ec;
+--card: #ffffff;
+--accent: #1f6f5c;
+--warn: #b3261e;
+--line: #e2dccb;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+margin: 0;
+font-family: system-ui, sans-serif;
+background: var(--paper);
+color: var(--ink);
+}
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 14px 24px;
+background: var(--ink);
+}
+header a, header .who { color: #fff; text-decoration: none; margin-left: 16px; }
+.brand { font-weight: 700; font-size: 20px; margin-left: 0; }
+main { max-width: 960px; margin: 0 auto; padding: 24px; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; align-items: center; }
+.stack { display: flex; flex-direction: column; gap: 10px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+
+.card, .panel {
+background: var(--card);
+border: 1px solid var(--line);
+border-radius: 12px;
+padding: 16px;
+}
+.panel { margin-bottom: 20px; }
+.card h3 { margin: 0 0 6px; }
+.muted { color: #6b6a63; margin: 0 0 10px; font-size: 14px; }
+input { padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; font-size: 15px; }
+button {
+padding: 9px 16px; border: 0; border-radius: 8px;
+background: var(--accent); color: #fff; font-size: 15px; cursor: pointer;
+}
+button.link { background: none; padding: 0; margin-left: 16px; text-decoration: underline; }
+.badge { font-size: 13px; padding: 3px 10px; border-radius: 20px; }
+.badge.ok { background: #dff3ea; color: var(--accent); }
+.badge.none { background: #f8dcd9; color: var(--warn); }
+
+message { padding: 0; margin-bottom: 14px; border-radius: 8px; }
+.message.ok, .message.error { padding: 10px 14px; }
+.message.ok { background: #dff3ea; color: var(--accent); }
+.message.error { background: #f8dcd9; color: var(--warn); }
+table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+.late { color: var(--warn); font-weight: 700; }
+@media (max-width: 700px) { .two { grid-template-columns: 1fr; } }
